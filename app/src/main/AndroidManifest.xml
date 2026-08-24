@@ -20,6 +20,12 @@
         <meta-data
             android:name="xposedminversion"
             android:value="93" />
+        <meta-data
+            android:name="author"
+            android:value="xixiaobei" />
+        <meta-data
+            android:name="github"
+            android:value="https://github.com/xixiaobei/NoTapTapAntiaddiction" />
     </application>
 
 </manifest>

@@ -1,3 +1,8 @@
+/*
+ * Author: xixiaobei
+ * GitHub: https://github.com/xixiaobei/NoTapTapAntiaddiction
+ * Free for learning/research. Commercial use prohibited.
+ */
 package com.xixiaobei.notaptapantiaddiction;
 
 import de.robv.android.xposed.IXposedHookLoadPackage;
