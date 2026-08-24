@@ -1,6 +1,6 @@
 /*
  * Author: xixiaobei
- * GitHub: https://github.com/xixiaobei/NoTapTapAntiaddiction
+ * GitHub: https://github.com/xixiao-bei/NoTapTapAntiaddiction
  * Free for learning/research. Commercial use prohibited.
  */
 package com.xixiaobei.notaptapantiaddiction;

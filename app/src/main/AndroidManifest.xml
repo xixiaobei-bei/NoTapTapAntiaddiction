@@ -25,7 +25,7 @@
             android:value="xixiaobei" />
         <meta-data
             android:name="github"
-            android:value="https://github.com/xixiaobei/NoTapTapAntiaddiction" />
+            android:value="https://github.com/xixiao-bei/NoTapTapAntiaddiction" />
     </application>
 
 </manifest>
